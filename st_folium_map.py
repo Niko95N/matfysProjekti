@@ -43,6 +43,9 @@ start_lat = df3['Latitude (°)'].mean()
 start_lon = df3['Longitude (°)'].mean()
 
 map = folium.Map(location=[start_lat, start_lon], zoom_start=15)
+df3 = df3.dropna(
+    subset=['Latitude (°)', 'Longitude (°)']
+)
 
 folium.PolyLine(df3[['Latitude (°)', 'Longitude (°)']].values, color='blue').add_to(map)
 
@@ -143,3 +146,5 @@ plt.show()
 #Kartta
 st.title('Kartta')
 st_map = st_folium.folium_static(map, width=700, height=500)
+
+st.write(df3.columns.tolist())
