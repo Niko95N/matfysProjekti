@@ -146,5 +146,3 @@ plt.show()
 #Kartta
 st.title('Kartta')
 st_map = st_folium.folium_static(map, width=700, height=500)
-
-st.write(df3.columns.tolist())
