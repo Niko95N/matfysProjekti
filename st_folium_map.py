@@ -24,7 +24,7 @@ def haversine(lat1, lon1, lat2, lon2):
 st.title('Kävelymittauksen analyysi')
 
 df = pd.read_csv('https://raw.githubusercontent.com/Niko95N/matfysProjekti/refs/heads/main/ProjektiData/Linear%20Acceleration.csv')
-path = "./ProjektiData/Location.csv"
+path = "https://raw.githubusercontent.com/Niko95N/matfysProjekti/refs/heads/main/ProjektiData/Location.csv"
 df3 = pd.read_csv(path)
 
 #Kokonaismatkan laskeminen
